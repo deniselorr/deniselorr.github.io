@@ -1,103 +1,129 @@
 <!DOCTYPE html>
 <html>
     <head> 
+
         <title>
             Denise Lor's Portfolio Site
         </title>
         <link rel="stylesheet" href="./style.css"/>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://use.typekit.net/bze4zvk.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script>
+            $("document").ready(
+            function() {
+                $(".hamburger").click(() => $(".nav-bar").slideToggle());
+                $(".closex").click(() => $(".nav-bar").fadeOut());
+            }
+            )
+        </script>
     </head>
     <body>
         <div class="nav-bar">
             <p>
-                denise lor
+            <a href="/"> 
+                    HOME
+            </a>
             </p>
             <p>
-                <a href="/"> 
-                    home
-                </a>
+            <a href="/about">
+                    ABOUT
+            </a>
             </p>
             <p>
-                <a href="/about">
-                    about
-                </a>
+            <a href="/branding">
+                    BRANDING
+            </a>
             </p>
             <p>
-                <a href="/packaging">
-                    packaging
-                </a>
+            <a href="/postcards">
+                    POSTCARDS
+            </a>
             </p>
             <p>
-                <a href="/branding">
-                    branding
-                </a>
+            <a href="/packaging">
+                    PACKAGING
+            </a>
             </p>
             <p>
-                <a href="/zines">
-                    zines
-                </a>
+            <a href="/archive">
+                    ARCHIVE
+            </a>
             </p>
+        <div class="closex">&#x2715;
         </div>
+        </div>
+        <div class="hamburger">&#9776;</div>
+        <div class="logo-container">
+        <img src="/asset/logo.png" alt="My Image" class="header-logo">
+        </div>
+        </div>
+    </body>
         </p>
-        <div class ="main-hero-image">
-            <p class ="horrible-text">
-                <b> where ideas take visual form. </b> 
-                </p>
-            <p class ="call-to-action">
-                <a href="mailto:deniselorarts@gmail.com">
-                <i> contact me </i> 
-                    </a>
-                </p>
-        </div>
-            <div class ="paragraph-header"> 
-                <b>Design with Intention</b>
-                </div>
-            <br>
-            <div class ="paragraph-text">
-                <p class="body-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco 
-                </p>
-                <p class="body-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                </p>
+        <div class ="header-stuff">
+             <div class="portrait-container">
+            <img src="/asset/portrait.png" alt="My Image" class="portrait-hero">
             </div>
-            <br>
-                <img src="/asset/secondaryhero.jpg" alt="My Image/>" class="secondary-hero-image">
-            <br/>
-            <p class ="quote"> 
-                <i> "make something worth remembering" - Jane Doe </i> 
-                </p>
-            <br>
-            <p class="logo-footer">
-                denise lor </b>
+            <p class ="name">
+            <b> DENISE LOR </b> 
+            </p>
+            <p class="tagline">
+            <b> Hi! I'm a graphic designer with an interest in branding, editorial design, and visual storytelling.  </b>
+            </p>
+            <div class ="call-to-action">
+            <a href="mailto:deniselorarts@gmail.com">
+            <b> contact me </b>
+            </a>
+        </div>
+        </div>
+        <div class="hero-collage">
+            <div class="hero-wide">
+            <img src="/asset/flower.JPG" alt="My Image">
+            </div>
+            <div class="hero-square">
+            <img src="/asset/tv.jpg" alt="My Image">
+            </div>
+            <div class="hero-small-wide">
+            <img src="/asset/walking.jpg" alt="My Image">
+            </div>
+            <div class="hero-square2">
+            <img src="/asset/cheesecake.JPG" alt="My Image">
+            </div>
+         </div>
+        <div class ="paragraph-text">
+            </p>
+            <p class="body-text">
+            My creative practice extends beyond the screen, drawing from illustration, painting, and other forms of image-making. Exploring different mediums helps me approach design with fresh perspectives and a willingness to experiment. 
+            </p>
+        </div>
+        <div class="logo2-container">
+            <img src="/asset/logo.png" alt="My Image" class="logo-footer">
+            </div>
+        </div>
             </p>
             <div class="footer">
                 <br/>
                 <a href="/"> 
-                    home 
+                    HOME 
                 </a>
                 <br/>
                 <a href="/about">
-                    about
+                    ABOUT
                 </a>
                 <br>
-                <a href="/packaging">
-                    packaging
+                <a href="/branding/">
+                    BRANDING
                 </a>
                 <br>
-                <a href="/branding">
-                    branding
+                <a href="/postcards">
+                    POSTCARDS
                 </a>
                 <br/>
-                <a href="/zines">
-                    zines
+                <a href="/packaging/">
+                    PACKAGING
                 </a>
                 <br>
-                <a href="https://www.instagram.com/deniselorarts/"
-                target="_blank">
-                    Instagram
+                <a href="/archive/">
+                    ARCHIVE
                 </a>
                 <br>
         </div>

@@ -1,23 +1,23 @@
 body {
-    font-family: "Montserrat", "Montserrat";
+    font-family: "Nitti Light";
 }
 body {
-    background-color: #F3F9AD;
+    background-color: #ffffff;
 }
 body {
-    color: #5C270E;
+    color: #000000;
 }
 a {
     text-decoration: none;
-    color: #5C270E;
+    color: #000;
     cursor: pointer;
     display: flex;
 }
 a:hover {
-    color: #F1601C
+    color: #b2bb63;
 }
 a:active {
-    color: #76944E;
+    color: #000;
 }
 .nav-bar {
     display: flex;
@@ -25,57 +25,159 @@ a:active {
     justify-content: center;
     align-items: center;
     gap: 8rem;
-    font-size: 25px;
+    font-size: 24px;
     margin-top: 25px;
-    font-weight: 600;
-}
-.main-hero-image {
+    font-weight: 1000;
+    
+    display: none;
+    background: #000000;
     width: 100vw;
-    height: 644px;
-    object-fit: cover;
-    background: url('./asset/mainhero.jpg');
-    background-size: cover;
-    background-repeat: no-repeat;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
 }
-.horrible-text {
-    color:#F3F9AD;
+.hamburger {
+    color: #000000;
+    font-size: 20px;
+}
+.closex {
     font-size: 40px;
+    color: #ffff;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.header-logo {
+    width: 7%;
+    margin-bottom: 160px;
+}
+.header-stuff {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     text-align: center;
+    padding-top: 300px;
+}
+.name {
+    color:#000;
+    font-size: 36px;
     overflow: auto;
     margin: 25px;
-    font-family: "Montserrat", "Montserrat";
+    font-family: "Nitti Light";
     font-weight: bold;
     flex-direction: row;
-    align-items: center;
+    margin-top: -340px;
+    margin-bottom: 0px;
+    margin-left: 89px;
+}
+.tagline {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    text-align: left;
+    padding-right: 170px;
+    padding-left: 300px;
+    margin-bottom: 20px;
+}    
+.logo-container {
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 65px;
     margin-top: 50px;
-    padding-top: 190px;
 }
 .call-to-action {
- color:#5C270E;
-    background-color: #F3F9AD;
-    font-size: 20px;
-    text-align: center;
-    padding: 10px;
+    color:#000;
+    display: flex;
+    font-size: 24px;
     overflow: scroll;
-    margin: 0 auto;
-    border-radius: 8px;
-    font-family: "Montserrat", "Montserrat";
-    font-weight: 550;
+    border-radius: 1px;
+    border: 1px solid #000;
+    font-family: "Nitti Light";
+    padding: 15px;
     margin-top: 12px;
     width: fit-content; 
+    align-items: center;
+
 }
 .call-to-action:hover {
     cursor: pointer;
-    background-color: #F1601C;
-    color: #F3F9AD;
+    background-color: #000;
+    color: #ffff;
 }
 .call-to-action:active {
     cursor: pointer;
-    background-color: #76944E;
-    color: #F3F9AD;
+    background-color: #b2bb63;
+    color: #ffff;
 }
 .call-to-action:focus {
-    color: #76944E;
+    color: #ffff;
+}
+.hero-collage {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-auto-rows: 200px;
+    grid-auto-flow: dense; 
+    grid-gap: 10px;
+    gap: 12px;
+    max-width: 200vw;
+    max-height: 30vw;
+    margin-top: 60px;
+    align-items: center;
+    margin: 20px;
+}
+.hero-wide {
+    position: relative;
+    object-fit: cover;
+    height: 200px;
+    overflow: hidden;
+    /*     grid-column: span 1;
+    grid-row: span 12; */
+}
+.hero-wide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.hero-square {
+    position: relative;
+    object-fit: cover;
+    height: 200px;
+    overflow: hidden;
+}
+.hero-square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.hero-small-wide {
+    position: relative;
+    object-fit: cover;
+    height: 200px;
+    overflow: hidden;
+}
+.hero-small-wide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.hero-square2 {
+    position: relative;
+    object-fit: cover;
+    height: 200px;
+    overflow: hidden;
+}
+.hero-square2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
 }
 .paragraph-header {
     text-align: center;
@@ -90,78 +192,35 @@ a:active {
     display: flex;
     flex-direction: column;
     justify-content: start;
+    text-align: right;
     align-items: center;
     column-gap: 45px;
     padding-right: 20px;
-    padding-left: 20px;
-    margin-bottom: 50px;
+    padding-left: 390px;
+    padding-top: 150px;
 }
 .paragraph-header {
     display: flex;
     flex-direction: column;
     gap: .75 rem;
 }
-@media screen and (min-width: 320px) {
-    .paragraph-text {
-        display: flex;
-        flex-direction: column;
-        justify-content: start;
-        align-items: center;
-        text-align: justify;
-        column-gap: 45px;
-        padding-right: 200px;
-        padding-left: 200px;
-        margin-bottom: 50px;
-    }
-    .paragraph-text {
-        display: flex;
-        flex-direction: row;
-        gap: 1.5 rem;
-    }
-    .horrible-text {
-        color:#F3F9AD;
-        font-size: 111px;
-        text-align: center;
-        overflow: auto;
-        margin: 25px;
-        font-family: "Montserrat", "Montserrat";
-        font-weight: bold;
-        flex-direction: row;
-        align-items: center;
-        margin-top: 50px;
-        padding-top: 130px;
-    }
-    .call-to-action {
-        color:#5C270E;
-        background-color: #F3F9AD;
-        font-size: 40px;
-        text-align: center;
-        padding: 25px;
-        overflow: scroll;
-        margin: 0 auto;
-        border-radius: 8px;
-        font-family: "Montserrat", "Montserrat";
-        font-weight: 550;
-        margin-top: 12px;
-        width: fit-content; 
-    }
+.portrait-container {
+    display: flex;
+    justify-content: center;
+
+    margin-top: -150px;
 }
-.secondary-hero-image {
-    width: 100vw;
-    height: 339px;
-    object-fit: cover;
+.portrait-hero {
+    width: 60%;
 }
-.quote {
-    text-align: center;
-    font-weight: 450;
-    font-size: 22px;
+.logo2-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
     margin-top: 50px;
-    margin-bottom: 50px;
 }
 .logo-footer {
-    text-align: center;
-    font-size: 30px;
-    font-weight: 800;
+    width: 3%;
     margin-bottom: 25px;
 }
 .footer {
@@ -215,4 +274,170 @@ a:active {
     font-size: 18px;
     text-align: center;
     display: block;
+}
+@media screen and (min-width: 768px) {
+    .nav-bar {
+        display: flex;
+        background: none;
+        position: relative;
+        width: auto;
+        height: auto;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+    }
+    .hamburger {
+        display: none;
+    }
+    .closex {
+        display: none;
+    }
+    .logo-container {
+        display: flex;
+        justify-content: flex-start;
+        padding-left: 65px;
+        margin-top: 100px;
+        margin-bottom: -440px;
+    }
+    .header-logo {
+    width: 7%;
+    }
+    .header-stuff {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    .name {
+        color:#000;
+        font-size: 36px;
+        text-align: left;
+        overflow: auto;
+        margin: 25px;
+        font-family: "Nitti Light";
+        font-weight: bold;
+        flex-direction: row;
+        align-items: flex-start;
+        padding-left: 40px;
+        margin-top: -900px;
+    }
+    .paragraph-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        text-align: right;
+        align-items: center;
+        column-gap: 45px;
+        padding-right: 70px;
+        padding-left: 1090px;
+        margin-bottom: 50px;
+    }
+    .tagline {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: flex-end;
+        text-align: left;
+        padding-right: 900px;
+        padding-left: 70px;
+        margin-bottom: 20px;
+    }
+    .call-to-action {
+        color:#000;
+        display: flex;
+        flex-direction: row;
+        font-size: 24px;
+        overflow: scroll;
+        border-radius: 1px;
+        border: 1px solid #000;
+        font-family: "Nitti Light";
+        padding: 15px;
+        margin-left: 70px;
+        margin-top: 12px;
+        width: fit-content; 
+    }
+    .hero-collage {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        align-content: start;
+        grid-auto-rows: 200px;
+        grid-auto-flow: dense; 
+        grid-gap: 10px;
+        gap: 7px;
+        max-width: 40vw;
+        max-height: 30vw;
+        margin-bottom: 200px;
+    }
+    .hero-wide {
+        position: relative;
+        object-fit: cover;
+        height: 200px;
+        overflow: hidden;
+    }
+    .hero-wide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+    .hero-square {
+        position: relative;
+        object-fit: cover;
+        height: 200px;
+        overflow: hidden;
+    }
+    .hero-square img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+    .hero-small-wide {
+        position: relative;
+        object-fit: cover;
+        height: 200px;
+        overflow: hidden;
+        grid-column: span 1;
+        grid-row: span 12;
+    }
+    .hero-small-wide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+    }
+    .paragraph-header {
+    text-align: center;
+    font-size: 39px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    margin-top: 50px;
+    }
+    .paragraph-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        text-align: right;
+        align-items: center;
+        column-gap: 45px;
+        padding-right: 20px;
+        padding-left: 390px;
+        padding-top: 150px;
+    }
+    .paragraph-header {
+        display: flex;
+        flex-direction: column;
+        gap: .75 rem;
+    }
+    .portrait-container {
+        display: flex;
+        justify-content: right;
+        margin-right: 65px;
+        margin-bottom: 500px;
+    }
+    .portrait-hero {
+        width: 35%;
+    }
 }
